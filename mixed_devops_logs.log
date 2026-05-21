@@ -1,0 +1,120 @@
+172.16.254.1 - - [20/May/2026:16:22:25 +0000] "GET /wp-admin.php HTTP/1.1" 404 3455 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+172.16.254.1 - - [20/May/2026:16:22:59 +0000] "GET /v2/_catalog HTTP/1.1" 500 1937 "-" "Python-urllib/3.10"
+[2026-05-20 16:23:51] [INFO] [worker-pool-3] Task processed successfully in 16ms.
+May 20 16:24:35 ip-10-0-0-1 sshd[2988]: Accepted publickey for deploy from 10.0.0.15 port 50352 ssh2
+172.16.254.1 - - [20/May/2026:16:25:23 +0000] "PUT /wp-admin.php HTTP/1.1" 200 3700 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+May 20 16:26:17 ip-10-0-0-1 sshd[2901]: Accepted publickey for admin from 192.168.1.50 port 31423 ssh2
+[2026-05-20 16:26:29] [INFO] [auth-service] Task processed successfully in 47ms.
+192.168.1.50 - - [20/May/2026:16:26:42 +0000] "GET /index.html HTTP/1.1" 301 2341 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+[2026-05-20 16:27:11] [ERROR] [worker-pool-3] Failed to connect to Redis cache on 127.0.0.1:6379. Connection timeout.
+May 20 16:27:23 ip-10-0-0-1 sshd[6415]: Failed password for root from 8.8.8.8 port 42068 ssh2
+[2026-05-20 16:27:45] [INFO] [auth-service] Task processed successfully in 31ms.
+185.220.101.5 - - [20/May/2026:16:28:05 +0000] "POST /wp-admin.php HTTP/1.1" 404 276 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+192.168.1.50 - - [20/May/2026:16:28:38 +0000] "GET /index.html HTTP/1.1" 401 4944 "-" "Go-http-client/1.1"
+May 20 16:28:52 ip-10-0-0-1 sshd[5462]: Accepted publickey for admin from 10.0.0.15 port 35875 ssh2
+May 20 16:29:07 ip-10-0-0-1 sshd[1037]: Failed password for root from 185.220.101.5 port 58505 ssh2
+[2026-05-20 16:29:31] [INFO] [worker-pool-3] Task processed successfully in 135ms.
+[2026-05-20 16:29:59] [INFO] [worker-pool-3] Task processed successfully in 150ms.
+[2026-05-20 16:30:25] [INFO] [auth-service] Task processed successfully in 144ms.
+May 20 16:30:59 ip-10-0-0-1 sshd[6042]: Accepted publickey for admin from 192.168.1.50 port 30907 ssh2
+10.0.0.15 - - [20/May/2026:16:31:38 +0000] "GET /api/v1/auth/login HTTP/1.1" 500 4475 "-" "Go-http-client/1.1"
+May 20 16:31:53 ip-10-0-0-1 sshd[7159]: Accepted publickey for deploy from 172.16.254.1 port 45984 ssh2
+May 20 16:32:35 ip-10-0-0-1 sshd[1676]: Accepted publickey for ubuntu from 192.168.1.50 port 52345 ssh2
+[2026-05-20 16:32:57] [ERROR] [db-pool] Failed to connect to Redis cache on 127.0.0.1:6379. Connection timeout.
+[2026-05-20 16:33:34] [WARNING] [auth-service] Connection pool usage above 80% (95%).
+May 20 16:34:31 ip-10-0-0-1 sshd[1326]: Failed password for root from 185.220.101.5 port 38968 ssh2
+May 20 16:35:31 ip-10-0-0-1 sshd[2617]: Accepted publickey for ubuntu from 192.168.1.50 port 44208 ssh2
+[2026-05-20 16:36:06] [INFO] [payment-gateway] Task processed successfully in 27ms.
+[2026-05-20 16:36:54] [ERROR] [auth-service] Failed to connect to Redis cache on 127.0.0.1:6379. Connection timeout.
+192.168.1.50 - - [20/May/2026:16:37:16 +0000] "GET /wp-admin.php HTTP/1.1" 404 1331 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+May 20 16:38:14 ip-10-0-0-1 sshd[6297]: Accepted publickey for ubuntu from 8.8.8.8 port 59939 ssh2
+185.220.101.5 - - [20/May/2026:16:38:47 +0000] "DELETE /index.html HTTP/1.1" 401 3552 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+May 20 16:39:29 ip-10-0-0-1 sshd[4725]: Accepted publickey for ubuntu from 172.16.254.1 port 58589 ssh2
+[2026-05-20 16:40:11] [INFO] [auth-service] Task processed successfully in 18ms.
+[2026-05-20 16:41:11] [ERROR] [auth-service] Failed to connect to Redis cache on 127.0.0.1:6379. Connection timeout.
+172.16.254.1 - - [20/May/2026:16:41:25 +0000] "POST /index.html HTTP/1.1" 500 921 "-" "Go-http-client/1.1"
+May 20 16:42:17 ip-10-0-0-1 sshd[3180]: Accepted publickey for admin from 10.0.0.15 port 50901 ssh2
+May 20 16:42:57 ip-10-0-0-1 sshd[2264]: Failed password for ubuntu from 185.220.101.5 port 39798 ssh2
+[2026-05-20 16:43:42] [WARNING] [worker-pool-3] Connection pool usage above 80% (86%).
+May 20 16:44:09 ip-10-0-0-1 sshd[1638]: Failed password for root from 10.0.0.15 port 32860 ssh2
+May 20 16:44:55 ip-10-0-0-1 sshd[1008]: Accepted publickey for deploy from 192.168.1.50 port 30444 ssh2
+May 20 16:45:26 ip-10-0-0-1 sshd[2400]: Accepted publickey for ubuntu from 192.168.1.50 port 51928 ssh2
+[2026-05-20 16:46:20] [ERROR] [db-pool] Failed to connect to Redis cache on 127.0.0.1:6379. Connection timeout.
+172.16.254.1 - - [20/May/2026:16:46:52 +0000] "PUT /v2/_catalog HTTP/1.1" 301 153 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+[2026-05-20 16:47:04] [WARNING] [payment-gateway] Connection pool usage above 80% (86%).
+[2026-05-20 16:47:15] [INFO] [auth-service] Task processed successfully in 114ms.
+[2026-05-20 16:48:14] [CRITICAL] [worker-pool-3] OutofMemoryError: Container memory limit reached. Killing worker process!
+[2026-05-20 16:48:42] [ERROR] [payment-gateway] Failed to connect to Redis cache on 127.0.0.1:6379. Connection timeout.
+May 20 16:48:54 ip-10-0-0-1 sshd[2874]: Accepted publickey for deploy from 192.168.1.50 port 43100 ssh2
+May 20 16:49:54 ip-10-0-0-1 sshd[4337]: Failed password for root from 185.220.101.5 port 46390 ssh2
+192.168.1.50 - - [20/May/2026:16:50:25 +0000] "POST /api/v1/auth/login HTTP/1.1" 404 2093 "-" "Python-urllib/3.10"
+192.168.1.50 - - [20/May/2026:16:51:08 +0000] "GET /v2/_catalog HTTP/1.1" 204 2311 "-" "Go-http-client/1.1"
+172.16.254.1 - - [20/May/2026:16:51:40 +0000] "GET /v2/_catalog HTTP/1.1" 200 2996 "-" "Go-http-client/1.1"
+May 20 16:52:21 ip-10-0-0-1 sshd[6227]: Failed password for invalid_user from 172.16.254.1 port 43522 ssh2
+May 20 16:52:47 ip-10-0-0-1 sshd[1147]: Accepted publickey for admin from 8.8.8.8 port 52976 ssh2
+[2026-05-20 16:53:35] [INFO] [worker-pool-3] Task processed successfully in 149ms.
+[2026-05-20 16:54:35] [INFO] [auth-service] Task processed successfully in 88ms.
+8.8.8.8 - - [20/May/2026:16:54:46 +0000] "POST /wp-admin.php HTTP/1.1" 404 3957 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+[2026-05-20 16:54:59] [WARNING] [db-pool] Connection pool usage above 80% (91%).
+[2026-05-20 16:55:56] [CRITICAL] [auth-service] OutofMemoryError: Container memory limit reached. Killing worker process!
+May 20 16:56:09 ip-10-0-0-1 sshd[6151]: Failed password for admin from 185.220.101.5 port 44384 ssh2
+May 20 16:56:24 ip-10-0-0-1 sshd[9651]: Failed password for root from 10.0.0.15 port 33607 ssh2
+May 20 16:56:49 ip-10-0-0-1 sshd[5601]: Accepted publickey for ubuntu from 10.0.0.15 port 35616 ssh2
+10.0.0.15 - - [20/May/2026:16:57:06 +0000] "GET /api/v1/users HTTP/1.1" 301 1536 "-" "Python-urllib/3.10"
+[2026-05-20 16:57:22] [ERROR] [auth-service] Failed to connect to Redis cache on 127.0.0.1:6379. Connection timeout.
+May 20 16:58:10 ip-10-0-0-1 sshd[3361]: Accepted publickey for deploy from 172.16.254.1 port 58723 ssh2
+May 20 16:58:23 ip-10-0-0-1 sshd[6424]: Failed password for deploy from 185.220.101.5 port 54051 ssh2
+185.220.101.5 - - [20/May/2026:16:59:00 +0000] "GET /wp-admin.php HTTP/1.1" 404 3235 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+May 20 16:59:47 ip-10-0-0-1 sshd[2121]: Failed password for root from 8.8.8.8 port 38851 ssh2
+185.220.101.5 - - [20/May/2026:17:00:04 +0000] "POST /v2/_catalog HTTP/1.1" 401 529 "-" "Python-urllib/3.10"
+192.168.1.50 - - [20/May/2026:17:00:54 +0000] "PUT /index.html HTTP/1.1" 200 3250 "-" "Go-http-client/1.1"
+8.8.8.8 - - [20/May/2026:17:01:47 +0000] "DELETE /v2/_catalog HTTP/1.1" 500 4609 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+May 20 17:02:43 ip-10-0-0-1 sshd[4836]: Accepted publickey for admin from 10.0.0.15 port 42271 ssh2
+May 20 17:03:13 ip-10-0-0-1 sshd[3099]: Accepted publickey for admin from 192.168.1.50 port 59888 ssh2
+May 20 17:03:31 ip-10-0-0-1 sshd[9096]: Accepted publickey for admin from 8.8.8.8 port 49792 ssh2
+[2026-05-20 17:04:08] [CRITICAL] [auth-service] OutofMemoryError: Container memory limit reached. Killing worker process!
+May 20 17:04:35 ip-10-0-0-1 sshd[9729]: Failed password for invalid_user from 185.220.101.5 port 33692 ssh2
+185.220.101.5 - - [20/May/2026:17:05:18 +0000] "GET /wp-admin.php HTTP/1.1" 404 1795 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+[2026-05-20 17:06:15] [CRITICAL] [db-pool] OutofMemoryError: Container memory limit reached. Killing worker process!
+May 20 17:06:29 ip-10-0-0-1 sshd[9528]: Failed password for ubuntu from 185.220.101.5 port 53057 ssh2
+[2026-05-20 17:07:14] [INFO] [payment-gateway] Task processed successfully in 131ms.
+May 20 17:07:55 ip-10-0-0-1 sshd[3831]: Failed password for root from 185.220.101.5 port 46619 ssh2
+[2026-05-20 17:08:25] [INFO] [payment-gateway] Task processed successfully in 110ms.
+10.0.0.15 - - [20/May/2026:17:09:23 +0000] "DELETE /wp-admin.php HTTP/1.1" 404 4067 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+[2026-05-20 17:09:50] [INFO] [db-pool] Task processed successfully in 133ms.
+[2026-05-20 17:10:22] [INFO] [worker-pool-3] Task processed successfully in 149ms.
+10.0.0.15 - - [20/May/2026:17:11:10 +0000] "PUT /index.html HTTP/1.1" 301 3952 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+May 20 17:11:51 ip-10-0-0-1 sshd[4768]: Accepted publickey for deploy from 172.16.254.1 port 47511 ssh2
+May 20 17:12:20 ip-10-0-0-1 sshd[7441]: Failed password for invalid_user from 185.220.101.5 port 45635 ssh2
+[2026-05-20 17:12:43] [CRITICAL] [db-pool] OutofMemoryError: Container memory limit reached. Killing worker process!
+May 20 17:13:07 ip-10-0-0-1 sshd[6766]: Failed password for admin from 185.220.101.5 port 30732 ssh2
+May 20 17:13:31 ip-10-0-0-1 sshd[5233]: Accepted publickey for ubuntu from 172.16.254.1 port 52062 ssh2
+[2026-05-20 17:13:59] [INFO] [auth-service] Task processed successfully in 56ms.
+8.8.8.8 - - [20/May/2026:17:14:40 +0000] "DELETE /api/v1/users HTTP/1.1" 301 1032 "-" "Python-urllib/3.10"
+[2026-05-20 17:15:37] [INFO] [worker-pool-3] Task processed successfully in 94ms.
+[2026-05-20 17:16:20] [INFO] [payment-gateway] Task processed successfully in 84ms.
+May 20 17:17:12 ip-10-0-0-1 sshd[7086]: Accepted publickey for ubuntu from 8.8.8.8 port 30355 ssh2
+May 20 17:17:39 ip-10-0-0-1 sshd[5664]: Accepted publickey for ubuntu from 10.0.0.15 port 42397 ssh2
+[2026-05-20 17:18:29] [INFO] [auth-service] Task processed successfully in 34ms.
+172.16.254.1 - - [20/May/2026:17:19:10 +0000] "POST /v2/_catalog HTTP/1.1" 200 849 "-" "Go-http-client/1.1"
+[2026-05-20 17:19:59] [INFO] [db-pool] Task processed successfully in 121ms.
+[2026-05-20 17:20:19] [CRITICAL] [db-pool] OutofMemoryError: Container memory limit reached. Killing worker process!
+[2026-05-20 17:20:56] [INFO] [payment-gateway] Task processed successfully in 41ms.
+[2026-05-20 17:21:55] [CRITICAL] [payment-gateway] OutofMemoryError: Container memory limit reached. Killing worker process!
+May 20 17:22:12 ip-10-0-0-1 sshd[3481]: Failed password for deploy from 185.220.101.5 port 40026 ssh2
+May 20 17:22:48 ip-10-0-0-1 sshd[3219]: Failed password for root from 8.8.8.8 port 46417 ssh2
+[2026-05-20 17:23:45] [INFO] [auth-service] Task processed successfully in 99ms.
+172.16.254.1 - - [20/May/2026:17:24:18 +0000] "DELETE /index.html HTTP/1.1" 301 669 "-" "Go-http-client/1.1"
+172.16.254.1 - - [20/May/2026:17:25:01 +0000] "GET /wp-admin.php HTTP/1.1" 404 4029 "-" "Mozilla/5.0 (compatible; Nmap Scripting Engine)"
+May 20 17:25:18 ip-10-0-0-1 sshd[1963]: Failed password for invalid_user from 8.8.8.8 port 37839 ssh2
+May 20 17:26:06 ip-10-0-0-1 sshd[2825]: Failed password for invalid_user from 172.16.254.1 port 36091 ssh2
+May 20 17:26:54 ip-10-0-0-1 sshd[7108]: Accepted publickey for deploy from 172.16.254.1 port 30646 ssh2
+[2026-05-20 17:27:48] [ERROR] [worker-pool-3] Failed to connect to Redis cache on 127.0.0.1:6379. Connection timeout.
+192.168.1.50 - - [20/May/2026:17:28:04 +0000] "GET /api/v1/auth/login HTTP/1.1" 404 2596 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+[2026-05-20 17:28:33] [CRITICAL] [auth-service] OutofMemoryError: Container memory limit reached. Killing worker process!
+May 20 17:28:43 ip-10-0-0-1 sshd[7846]: Accepted publickey for deploy from 8.8.8.8 port 31795 ssh2
+[2026-05-20 17:29:07] [INFO] [payment-gateway] Task processed successfully in 119ms.
+[2026-05-20 17:29:53] [INFO] [worker-pool-3] Task processed successfully in 88ms.
+[2026-05-20 17:30:08] [CRITICAL] [worker-pool-3] OutofMemoryError: Container memory limit reached. Killing worker process!
+[2026-05-20 17:30:29] [CRITICAL] [auth-service] OutofMemoryError: Container memory limit reached. Killing worker process!
+[2026-05-20 17:31:02] [WARNING] [auth-service] Connection pool usage above 80% (83%).
